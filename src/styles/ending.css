@@ -1,0 +1,13 @@
+.end{position:relative;flex:none;container-type:size;color:#4d2a2a}
+.letterbox{width:min(94vw,63svh,560px);aspect-ratio:3/4}
+.pagebox{width:min(90vw,50svh,480px);aspect-ratio:5/8;background:url(/assets/thank_you/26-thank-you-background.webp) center/100% 100%;filter:drop-shadow(0 18px 25px #5a122855)}
+.end .back{position:absolute;inset:0;width:100%;height:100%}
+.end .inner{position:absolute;inset:13% 17%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.5cqw}
+.end h2,.end h3{font-family:'Great Vibes',cursive;font-weight:400;color:#8a1f3d;line-height:1.2}
+.end h2{font-size:13cqw}.end h3{font-size:9.5cqw}.end p{font-size:5cqw;margin:0;line-height:1.35}
+.end .tiara{width:20cqw;height:11cqw;object-fit:cover}.end .rule{width:48cqw;height:7cqw;object-fit:cover}.end .rule.tall{height:16cqw;object-fit:contain}
+.end .posy{width:24cqw;height:24cqw;object-fit:contain}
+.end .lovers{flex:1;min-height:0;width:100%;object-fit:contain}.end .birds{width:30cqw;height:13cqw;object-fit:cover}
+.end dl{width:100%;margin:2cqw 0}.end dl div{padding:1.4cqw 0;border-bottom:1px solid #b08d4588}
+.end dt{font-size:3.6cqw;color:#8d6a2c}.end dd{font-size:4.4cqw;margin:0;overflow-wrap:anywhere}.end a{color:#8a1f3d}
+.end .legal{font-size:3.6cqw}

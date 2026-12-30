@@ -1,0 +1,39 @@
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-snap-type:y proximity}body{background:#3d0b1a;color:#4d2a2a;font-family:'Cormorant Garamond',serif;font-weight:600}
+.step{height:100vh;height:100svh;scroll-snap-align:start}
+.stage{position:fixed;inset:0;overflow:hidden}
+.bg,.fill,.layer{position:absolute;inset:0;width:100%;height:100%}.bg{object-fit:cover}
+.floor{position:absolute;left:-50%;width:200%;bottom:0;height:34%;transform-origin:bottom;transform:perspective(300px) rotateX(48deg);background:repeating-conic-gradient(#f7e8d2 0 25%,#d9b98c 0 50%) 0 calc(var(--walk,0)*360px)/120px 120px;mask-image:linear-gradient(transparent,#000);opacity:.8}
+.layer{display:flex;justify-content:center;transform-origin:50% 58%;will-change:transform,opacity;visibility:hidden}
+.gatewrap{pointer-events:none}.gate{position:absolute;bottom:0;width:max(104vw,76svh);aspect-ratio:3/4;flex:none}
+.bunch{position:absolute;bottom:0;width:30%}.bunch.l{left:4%}.bunch.r{right:4%}
+.hall{align-items:center;text-align:center;font-size:clamp(10px,min(4vw,2svh),21px);line-height:1.35;padding:6svh 12px}
+.hall p{margin:.4em 0}.script{font-family:'Great Vibes',cursive;font-weight:400;color:#8a1f3d;font-size:2.4em;line-height:1.15}.big{font-size:3em}
+.card,.dcard{width:min(92vw,24em);background:#fff8edf2;border:3px double #a8813a;border-radius:11em 11em 1em 1em;padding:2.2em 1em 1.2em;box-shadow:0 0 0 6px #7c1d38,0 0 0 8px #d9b867,0 25px 60px #0007}
+.soft{padding-top:3em}.crown{width:4em;margin:auto;display:block}.swirl{width:9em;margin:auto;display:block}
+.date{display:flex;flex-direction:column;align-items:center}.crest{width:11em;max-height:16svh;object-fit:contain;margin:0 auto -1em;position:relative;display:block}
+.dcard{aspect-ratio:auto;background:url(/assets/countdown/05-countdown-card.png) center/100% 100%;border:0;border-radius:0;box-shadow:none;width:min(90vw,23em);padding:3em 2.2em}
+.reveal{position:relative;padding:1.2em 0;font-size:1.15em}.scratch{position:absolute;inset:0;width:100%;height:100%;touch-action:none;transition:opacity .8s;border-radius:8px}.gone{opacity:0;pointer-events:none}
+.units{display:grid;grid-template-columns:repeat(4,1fr);gap:.4em;margin-top:.8em}.units div{background:#7c1d38;color:#f8e3a4;border:1px solid #d9b867;border-radius:2em 2em .3em .3em;padding:.7em 0}.units b{display:block;font-size:1.6em}.units span{font-size:.8em}
+.framed{position:relative;height:min(84svh,123vw,40em);aspect-ratio:3/4;display:flex;flex-direction:column;justify-content:center;padding:0 3.5em;background:radial-gradient(closest-side,#fff8ed 80%,#fff8edcc 90%,transparent)}.framed>p,.framed>h2,.framed>.crown,.framed>.swirl{position:relative}
+.scroll{background:none}.pflower{position:absolute;width:45%;right:-8%;bottom:-3%}
+.two{display:flex;justify-content:center;align-items:flex-end;gap:1em;perspective:900px}
+.meet figure{width:min(44vw,14em);background:#fff8ede8;border:3px double #a8813a;border-radius:8em 8em 1em 1em;padding:.8em .3em}.meet figure img{height:30svh;width:100%;object-fit:contain}
+.meet>.script,.tag{background:#fff8edee;border-radius:3em;padding:0 1em;display:inline-block}.meet>.crown,.meet>.swirl{display:none}
+.hallway{width:100%}.bow{width:7em;max-height:12svh;object-fit:contain;display:block;margin:auto}
+.portrait{position:relative;width:min(46vw,34svh,19em);aspect-ratio:3/4;margin-top:1em;flex:none}.p0{transform:rotateY(24deg)}.p1{transform:rotateY(-24deg)}
+.frame{position:absolute;inset:0;width:100%;height:100%}.photo{position:absolute;left:25%;top:23%;width:50%;height:55%;object-fit:cover;object-position:top;background:#f8eee0}
+.view{position:relative;width:min(100%,20svh*4/3);aspect-ratio:4/3;margin:auto}.scene{position:absolute;left:20%;top:23%;width:60%;height:53%;object-fit:cover}
+.btn{display:inline-flex;gap:.4em;align-items:center;background:linear-gradient(110deg,#a8813a,#f8e3a4,#a8813a);color:#4d0f22;border:1px solid #fff3cf;border-radius:3em;padding:.6em 1.4em;font:700 1em 'Cormorant Garamond',serif;text-decoration:none;cursor:pointer;margin-top:.4em}
+.cal{display:flex;gap:.4em;justify-content:center;flex-wrap:wrap}.cal .btn{font-size:.85em;padding:.5em .8em}
+.pair{height:15svh;margin:auto;display:block}.footer{width:100%;display:block}
+.garland{position:absolute;top:-2vh;left:-5%;width:110%;max-height:15svh;object-fit:cover;z-index:200;pointer-events:none}
+.corner{position:absolute;top:0;width:min(34vw,42svh);z-index:201;pointer-events:none;animation:sway 6s ease-in-out infinite alternate}.tl{left:0;transform-origin:0 0}.tr{right:0;transform-origin:100% 0}@keyframes sway{to{rotate:3deg}}
+.base{position:absolute;bottom:0;left:0;width:100%;height:5svh;object-fit:contain;z-index:200;pointer-events:none}
+.petals{position:absolute;inset:0;z-index:202;pointer-events:none}.petals i{position:absolute;top:-4%;width:11px;height:15px;border-radius:80% 0;background:#ee9fadcc;animation:fall linear infinite}@keyframes fall{to{top:104%;transform:translateX(70px) rotateX(540deg) rotate(360deg)}}
+.round{position:fixed;bottom:14px;width:44px;height:44px;border-radius:50%;border:2px solid #a8813a;background:#fff8ed;color:#7c1d38;display:grid;place-items:center;z-index:10;cursor:pointer}.music{right:14px}.next{left:14px}
+.cover{position:fixed;inset:0;z-index:20;perspective:1400px}.door{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(90deg,#4d0f22,#7c1d38 22px,#4d0f22 44px);border:6px double #d9b867}.left{left:0;transform-origin:left}.right{right:0;transform-origin:right}
+.front{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2svh}.front h1{color:#f8e3a4;font-size:clamp(40px,8svh,72px)}.mono{width:min(78vw,52svh);border-radius:50%;background:radial-gradient(#fffdf6 62%,#f6dfc0);box-shadow:0 0 0 4px #d9b867,0 0 0 12px #5a1228,0 0 0 14px #d9b867,0 0 80px #f1d58a88}.front .btn{font-size:19px}
+:focus-visible{outline:3px solid #f8e3a4;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.petals{display:none}}
+.swirl{height:2.2em;object-fit:cover}.crown{height:2.8em;object-fit:cover}.pair+.swirl{height:8svh;object-fit:contain}.crest{width:15em;max-height:21svh}.dcard{filter:drop-shadow(0 18px 22px #5a122866)}
+@media(orientation:landscape){.gate{width:112svh;aspect-ratio:auto;height:108svh}.bunch{width:22%;left:auto}.bunch.l{left:-4%}.bunch.r{right:-4%}.corner{width:min(20vw,36svh)}.garland{max-height:11svh}}
